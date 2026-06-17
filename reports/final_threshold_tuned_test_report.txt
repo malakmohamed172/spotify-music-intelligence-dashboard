@@ -1,0 +1,36 @@
+Spotify Hit Song Prediction - Threshold Tuned Final Report
+======================================================================
+
+Best threshold based on validation F1:
+threshold    0.800000
+accuracy     0.914419
+precision    0.206363
+recall       0.511727
+f1           0.294118
+Name: 79, dtype: float64
+
+Selected business threshold:
+threshold    0.800000
+accuracy     0.914419
+precision    0.206363
+recall       0.511727
+f1           0.294118
+Name: 79, dtype: float64
+
+Final Test Metrics:
+threshold: 0.8
+accuracy: 0.9133793923185499
+precision: 0.2028985507246377
+recall: 0.5074626865671642
+f1: 0.28989037758830694
+roc_auc: 0.890100977344103
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.93      0.95     12992
+           1       0.20      0.51      0.29       469
+
+    accuracy                           0.91     13461
+   macro avg       0.59      0.72      0.62     13461
+weighted avg       0.95      0.91      0.93     13461

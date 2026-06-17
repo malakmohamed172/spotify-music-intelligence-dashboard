@@ -1,0 +1,23 @@
+Spotify Hit Song Prediction - Final Test Report
+============================================================
+
+Best model: logistic_regression
+
+Final Test Metrics:
+model: logistic_regression
+dataset: test
+accuracy: 0.7631676695639255
+precision: 0.11498159161710564
+recall: 0.8656716417910447
+f1: 0.203
+roc_auc: 0.890100977344103
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.76      0.86     12992
+           1       0.11      0.87      0.20       469
+
+    accuracy                           0.76     13461
+   macro avg       0.55      0.81      0.53     13461
+weighted avg       0.96      0.76      0.84     13461

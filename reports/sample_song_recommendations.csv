@@ -1,0 +1,11 @@
+track_id,track_name,artists,album_name,track_genre,popularity,popularity_level,is_hit,duration_min,explicit,danceability,energy,valence,tempo,similarity_score
+2bdVgAQgosGUJoViVDNeOV,LIMBO,keshi,GABRIEL,chill,62,Medium,0,3.5464,True,0.577,0.366,0.0841,129.923,0.8909099046051265
+0PQK5efczMVIIjScPRZYH5,atlas,keshi,skeletons,chill,57,Medium,0,2.8586666666666667,True,0.602,0.491,0.176,119.964,0.88542862351788
+3j4P8ytkoDpBFePPrXHEbe,Moonboy,Bennett Coast,Moonboy,chill,56,Medium,0,2.2038333333333333,True,0.507,0.375,0.0519,90.006,0.848708945982956
+69A2Is73MJOl3PzSpdI8P6,3AM,Janine,3AM,chill,56,Medium,0,3.6009166666666665,True,0.643,0.42,0.204,108.971,0.8418077951156152
+6V51uUttUn0l3Q4duRxZTq,Payphone,fenekot,Payphone,chill,47,Medium,0,1.92825,True,0.574,0.411,0.0764,93.934,0.8109521579166373
+5QWGib8UBj4U9ybzmpuTUv,it kills me,demxntia;keshi,it kills me,chill,65,Medium,0,2.5904666666666665,True,0.534,0.449,0.24,105.075,0.8101514893967843
+5jl0UgNHaXiCR7ZpHfHNul,idfc,neon,idfc,chill,43,Medium,0,4.715783333333333,True,0.458,0.309,0.0987,94.978,0.8091491107782774
+6xjxMWGsprmtUVMDaMhgH0,Grow Old with Me,Tom Odell,Long Way Down (Deluxe),chill,59,Medium,0,3.045333333333333,True,0.505,0.591,0.39,146.174,0.8079016557375002
+4zFHwVj4A8s0G5f7aOlpKo,Hometown Glory,Adele,19,british,62,Medium,0,4.520433333333333,True,0.436,0.336,0.21,122.456,0.7960601015999741
+6KQ1kXpm6fNi5covVSMvz1,Why You,Sway Bleu,Why You,chill,59,Medium,0,2.5106333333333333,True,0.422,0.53,0.209,93.35,0.7892968362145905
